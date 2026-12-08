@@ -1,5 +1,5 @@
 /* オフライン用 Service Worker（アプリ本体のみキャッシュ。データは localStorage 側） */
-var CACHE = 'mahjong-seisan-v2';
+var CACHE = 'mahjong-seisan-v3';
 var FILES = ['./', 'index.html', 'style.css', 'core.js', 'app.js', 'manifest.webmanifest', 'icon.svg'];
 self.addEventListener('install', function (e) {
   e.waitUntil(caches.open(CACHE).then(function (c) { return c.addAll(FILES); }).then(function () { return self.skipWaiting(); }));

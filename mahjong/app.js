@@ -411,7 +411,7 @@
       };
       fr.readAsText(el.files[0]); return;
     }
-    if (el.dataset.ch && CH[el.dataset.ch]) { CH[el.dataset.ch](el); save(); if ([sessRule, cRule, cWinner, cLoser].indexOf(el.dataset.ch) >= 0) render(); }
+    if (el.dataset.ch && CH[el.dataset.ch]) { CH[el.dataset.ch](el); save(); if (['sessRule', 'cRule', 'cWinner', 'cLoser'].indexOf(el.dataset.ch) >= 0) render(); }
   });
   render();
 })();
