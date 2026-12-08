@@ -225,7 +225,7 @@
       '<div class="row">ボーナス牌（抜きドラ） <select data-ch="rule" data-k="bonusTile">' + opts([['none', 'なし'], ['north', '北抜き（三麻）'], ['flower', '花牌（春夏秋冬）']], R.bonusTile) + '</select></div>' +
       err.map(function (e) { return '<div class="warn">' + esc(e) + '</div>'; }).join('');
     if (R.mode === 'custom') {
-      h += '<h3>ローカル役（追加・名前と翻数の編集・有効／無効）</h3><table><tr><th>役名</th><th>門前翻</th><th>鳴き翻</th><th>役満</th><th>有効</th><th></th></tr>' +
+      h += '<h3>ローカル役（追加・名前と翻数の編集・有効／無効）</h3><table class="lyt"><tr><th>役名</th><th>門前翻</th><th>鳴き翻</th><th>役満</th><th>有効</th><th></th></tr>' +
         R.localYaku.map(function (y, i) {
           return '<tr><td><input data-ch="ly" data-i="' + i + '" data-k="name" value="' + esc(y.name) + '"></td>' +
             '<td><input type="number" data-ch="ly" data-i="' + i + '" data-k="han" value="' + y.han + '"></td>' +
@@ -411,7 +411,7 @@
       };
       fr.readAsText(el.files[0]); return;
     }
-    if (el.dataset.ch && CH[el.dataset.ch]) { CH[el.dataset.ch](el); save(); render(); }
+    if (el.dataset.ch && CH[el.dataset.ch]) { CH[el.dataset.ch](el); save(); if ([sessRule, cRule, cWinner, cLoser].indexOf(el.dataset.ch) >= 0) render(); }
   });
   render();
 })();

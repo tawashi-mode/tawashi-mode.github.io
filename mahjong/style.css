@@ -30,3 +30,15 @@ th:first-child,td:first-child{text-align:left}
 .pt{border:1px solid #ddd;border-radius:10px;padding:8px;text-align:center}
 .pt.dealer{border-color:#c9a400;background:#fff8dc}
 .meld{border:1px dashed #ccc;border-radius:8px;padding:4px;margin:4px 0}
+
+section{overflow-x:auto}
+.lyt{table-layout:fixed}
+.lyt th:nth-child(1),.lyt td:nth-child(1){width:30%}
+.lyt th:nth-child(2),.lyt td:nth-child(2){width:17%}
+.lyt th:nth-child(3),.lyt td:nth-child(3){width:17%}
+.lyt th:nth-child(4),.lyt td:nth-child(4){width:12%}
+.lyt th:nth-child(5),.lyt td:nth-child(5){width:15%}
+.lyt th:nth-child(6),.lyt td:nth-child(6){width:9%}
+.lyt input[type=number]{width:100%}
+.lyt input[data-k=name]{width:100%;min-width:0}
+.lyt button{padding:6px 4px;font-size:14px}
